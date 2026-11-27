@@ -131,6 +131,10 @@ const copyrightBtn = document.getElementById("open-copyright");
 const copyright = read(document.getElementById("copyright"));
 copyrightBtn.onclick = () => openWin(copyright, copyrightBtn);
 
+const impdatBtn = document.getElementById("open-impdat");
+const impdat = read(document.getElementById("impdat"));
+impdatBtn.onclick = () => openWin(impdat, impdatBtn);
+
 const notesBtn = document.getElementById("open-notes");
 const notes = read(document.getElementById("notes"));
 notesBtn.onclick = () => openWin(notes, notesBtn);
