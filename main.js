@@ -96,7 +96,7 @@ function openWin(p, from) {
     const f = w.querySelector("iframe");
     if (f) f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "pauseVideo", args: [] }), "*");
   });
-  w.querySelector(".g").onclick = () => w.classList.toggle("max");
+  
   w.addEventListener("pointerdown", () => focusWin(w));
   makeDraggable(w, w.querySelector(".bar"));
   desk.appendChild(w); setOrigin(w, from); wins[p.title] = w; focusWin(w);
@@ -127,17 +127,19 @@ const aboutBtn = document.getElementById("open-about");
 const about = read(document.getElementById("about"));
 aboutBtn.onclick = () => openWin(about, aboutBtn);
 
+const notesBtn = document.getElementById("open-notes");
+const notes = read(document.getElementById("notes"));
+notesBtn.onclick = () => openWin(notes, notesBtn);
+
 const copyrightBtn = document.getElementById("open-copyright");
 const copyright = read(document.getElementById("copyright"));
 copyrightBtn.onclick = () => openWin(copyright, copyrightBtn);
 
-const impdatBtn = document.getElementById("open-impdat");
-const impdat = read(document.getElementById("impdat"));
-impdatBtn.onclick = () => openWin(impdat, impdatBtn);
 
-const notesBtn = document.getElementById("open-notes");
-const notes = read(document.getElementById("notes"));
-notesBtn.onclick = () => openWin(notes, notesBtn);
+const impressum_datenschutzBtn = document.getElementById("open-impressum_datenschutz");
+const impressum_datenschutz = read(document.getElementById("impressum_datenschutz"));
+impressum_datenschutzBtn.onclick = () => openWin(impressum_datenschutz, impressum_datenschutzBtn);
+
 
 const ideasBtn = document.getElementById("open-ideas");
 const ideas = read(document.getElementById("ideas"));
